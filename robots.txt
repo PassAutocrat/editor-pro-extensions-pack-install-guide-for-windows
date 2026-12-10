@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://passautocrat.github.io/editor-pro-extensions-pack-install-guide-for-windows/sitemap.xml
